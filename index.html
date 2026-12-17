@@ -266,6 +266,31 @@
 
     .section-header p { color: var(--muted); }
 
+
+    /* Intro / Vinheta */
+    .intro-section { padding: 72px 0 12px; }
+    .intro-box {
+      max-width: 920px;
+      margin: 0 auto;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid rgba(99, 102, 241, 0.45);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), 0 0 42px rgba(59, 130, 246, 0.22);
+      background: #000;
+    }
+    .intro-box video {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+    }
+    .intro-caption {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-top: 16px;
+    }
+
     /* Portfólio */
     .grid {
       display: grid;
@@ -477,6 +502,20 @@
   </header>
 
   <main>
+
+    <!-- Intro / Vinheta -->
+    <section id="intro" class="container intro-section">
+      <div class="section-header">
+        <span class="section-tag">Intro Oficial</span>
+        <h2>Vinheta MVaz Edição</h2>
+        <p>A abertura oficial da página e dos meus vídeos — modelagem e animação 3D, composição e efeitos feitos por mim.</p>
+      </div>
+      <div class="intro-box">
+        <video src="vinheta-mvaz.mp4" autoplay muted loop playsinline controls preload="metadata"></video>
+      </div>
+      <p class="intro-caption">Ative o som para ouvir a explosão. Soldados e blindado animados em 3D, compostos e finalizados na MVaz Edição.</p>
+    </section>
+
     <!-- Portfólio -->
     <section id="portfolio" class="container">
       <div class="section-header">
